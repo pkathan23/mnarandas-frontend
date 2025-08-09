@@ -1,1 +1,1 @@
-# mnarandas-frontend
+Deploy to Vercel: Create account, drag & drop the folder, deploy. See prior instructions.
